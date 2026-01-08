@@ -1,0 +1,18 @@
+ css
+colors
+button > purple blue
+background > glossy black
+container > glass in alliance with background'
+.
+ html structure 
+heading
+container > Click the generate button below to generate a rizz
+button
+.
+ javaScript
+first grab tex-content and button
+add eventlistner to button >
+first step is to display array.
+second step make the array random.
+third step work on the transiton
+
